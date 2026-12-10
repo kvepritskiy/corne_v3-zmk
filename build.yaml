@@ -13,10 +13,10 @@
 #
 ---
 include:
-  - board: nice_nano_v2
+  - board: nice_nano@1//zmk
     shield: corne_left nice_oled
     snippet: studio-rpc-usb-uart
-  - board: nice_nano_v2
+  - board: nice_nano@1//zmk
     shield: corne_right nice_oled
 
   # - board: nice_nano_v2
